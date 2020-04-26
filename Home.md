@@ -1,1 +1,4 @@
-Welcome to the OrchestrionPlugin wiki!
+Just some dev notes here for now.
+
+
+[[BGM Notes|BGM Notes]]
