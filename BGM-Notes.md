@@ -11,6 +11,7 @@ Priorities:
 * Mount music seems to be at priority 6
 * Wedding music seemed to be at priority 0
 * Battle music is at zone priority
+* Some methods do check another value on the outer object that might correspond to a current max priority - needs investigation
 
 Song IDs:
 * Song id 0 is used to clear a priority level, but only when written to songId2
