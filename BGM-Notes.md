@@ -9,9 +9,11 @@ Priorities:
   * eg, GC music inside the command center
 * GATE music in the gold saucer is at priority 4
 * Mount music seems to be at priority 6
+  * The mount music id is always written to songId3, but if the user has mount music disabled, songId2 will be 0 (and it won't play)
 * Wedding music seemed to be at priority 0
 * Battle music is at zone priority
 * Some methods do check another value on the outer object that might correspond to a current max priority - needs investigation
+* Often in the cases of zone music overrides (beast tribes, festivals, etc), priorities 10 and 11 will be used, but priority 10 (for the override) will periodically reset songId2 to 0 for a short time.  This doesn't result in a music change for the user (but makes "Now Playing" a mess)
 
 Song IDs:
 * Song id 0 is used to clear a priority level, but only when written to songId2
