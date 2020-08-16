@@ -26,3 +26,11 @@ Timers:
 
 Misc:
 * Furniture orchestrions disable and bypass bgm entirely
+* songId is not a set of flags, though its value is unclear
+  * Sometimes it is just the actual song id
+  * Sometimes it is a seemingly random value, that often differs by song
+  * If it is 0, it seems like that priority block is not active, regardless of other songIds
+* songId2 seems to be the actual song that is playing... mostly
+  * It sometimes changes to 0 briefly before reverting, and this does not trigger an actual music change
+* songId3 seems to also be the actual song id, but it doesn't control playback
+  * eg, mount music disabled but on a mount, prio 6 will have songId and songId2 == 0, but songId3 will still be the mount music (and not play)
